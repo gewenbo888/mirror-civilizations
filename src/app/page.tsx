@@ -52,6 +52,86 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* Sovereign Infrastructure strip */}
+      <section className="mx-auto mt-16 max-w-5xl px-[clamp(1rem,4vw,3rem)]">
+        <div className="rounded-3xl border border-ink-950/15 bg-parchment-50/90 p-8 md:p-12">
+          <div className="font-mono text-[11px] uppercase tracking-[0.28em] text-ink-900/70">
+            <span className="lang-en">Sovereign Infrastructure</span>
+            <span className="lang-zh">主权基础设施</span>
+          </div>
+          <h2 className="mt-2 font-display text-3xl md:text-4xl text-ink-950 leading-tight">
+            <span className="lang-en">Turn civilizational grammar into owned systems.</span>
+            <span className="lang-zh han-display">把文明语法，变成可拥有的执行资产。</span>
+          </h2>
+          <p className="mt-3 text-sm md:text-base text-ink-900/80 leading-relaxed max-w-3xl">
+            <span className="lang-en">
+              Reading deep philosophy without owned execution systems still costs builders 20+ hours a week and $1,663 in fragmented SaaS subscriptions. After 29 days auditing 80 live MCP &amp; x402 tools, however, most builders still get stuck wiring tools, so we packaged two direct paths to sovereign assets.
+            </span>
+            <span className="lang-zh han-display">
+              只读思想却没有自有执行系统，每周仍会白白烧掉 20 小时与 $1,663 分散软件订阅成本。经过 29 天实测 80 套在线 MCP/x402 工具，但是大多数人仍卡在工具拼接，所以我们把理念压缩为两条可立即交付的主权路径。
+            </span>
+          </p>
+          <div className="mt-6 grid gap-4 md:grid-cols-2">
+            <a
+              href="https://psyverse.fun/pay?src=mirror-civilizations"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group block rounded-2xl border border-ink-950/15 bg-white/70 p-6 hover:border-ink-950/40 transition-colors"
+            >
+              <div className="font-mono text-[10.5px] uppercase tracking-[0.2em] text-ink-900/70">
+                <span className="lang-en">Master Edition · $29 / $49 · 1v1 $499</span>
+                <span className="lang-zh">五卷全集 · ¥99 / ¥199 · 1v1 ¥2,999</span>
+              </div>
+              <div className="mt-2 font-display text-2xl text-ink-950">
+                <span className="lang-en">Reality Sovereignty</span>
+                <span className="lang-zh han-display">《现实主权：一人工业联合体》</span>
+              </div>
+              <p className="mt-2 text-sm text-ink-900/75 leading-relaxed">
+                <span className="lang-en">180,000-word 5-volume treatise + offline Web-Book + Obsidian dual-link vault for building an autonomous AI-native operation.</span>
+                <span className="lang-zh han-display">18 万字五卷本实践论 + 离线交互 Web-Book + Obsidian 双链知识库，面向个人工业联合体与硅基智能体架构。</span>
+              </p>
+              <div className="mt-4 font-mono text-[11px] uppercase tracking-[0.16em] text-ink-950">
+                <span className="lang-en">Unlock via psyverse.fun/pay →</span>
+                <span className="lang-zh">前往数字自贩机解锁 →</span>
+              </div>
+            </a>
+            <a
+              href="https://sovereign-ai.psyverse.fun/?src=mirror-civilizations"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group block rounded-2xl border border-ink-950/15 bg-white/70 p-6 hover:border-ink-950/40 transition-colors"
+            >
+              <div className="font-mono text-[10.5px] uppercase tracking-[0.2em] text-ink-900/70">
+                <span className="lang-en">Production Bundle · $59 vs $1,663</span>
+                <span className="lang-zh">生产级套件 · $59 打包（单买 $1,663）</span>
+              </div>
+              <div className="mt-2 font-display text-2xl text-ink-950">
+                <span className="lang-en">Sovereign AI Hub (79 Tools · 77 Kits)</span>
+                <span className="lang-zh han-display">Sovereign AI Hub（79 工具 · 77 源码包）</span>
+              </div>
+              <p className="mt-2 text-sm text-ink-900/75 leading-relaxed">
+                <span className="lang-en">79 live Base USDC x402 APIs &amp; MCP endpoints plus 77 self-hosted Node/CLI kits with 5-chain USDC/USDT verification and 0% platform cut.</span>
+                <span className="lang-zh han-display">79 款在线 Base USDC x402 API 与 MCP 端点 + 77 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签，零平台抽成。</span>
+              </p>
+              <div className="mt-4 font-mono text-[11px] uppercase tracking-[0.16em] text-ink-950">
+                <span className="lang-en">Open Sovereign AI Hub →</span>
+                <span className="lang-zh">进入 Sovereign AI Hub →</span>
+              </div>
+            </a>
+          </div>
+          <div className="mt-5 flex flex-wrap gap-5 font-mono text-[11px] uppercase tracking-[0.16em] text-ink-900/70">
+            <a href="https://ai-for-money.psyverse.fun/?src=mirror-civilizations" target="_blank" rel="noopener noreferrer" className="hover:text-ink-950">
+              <span className="lang-en">AI for Money Playbooks ↗</span>
+              <span className="lang-zh">AI 搞钱实战配方库 ↗</span>
+            </a>
+            <a href="https://psyverse.fun/payment?src=mirror-civilizations" target="_blank" rel="noopener noreferrer" className="hover:text-ink-950">
+              <span className="lang-en">WeChat · Alipay · Base USDC · PayPal ↗</span>
+              <span className="lang-zh">微信 · 支付宝 · Base USDC · PayPal ↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
     </>
   );
 }

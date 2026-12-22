@@ -28,6 +28,10 @@ export default function Footer() {
             <span className="lang-en">Portfolio</span><span className="lang-zh">系列</span>
           </div>
           <ul className="mt-3 space-y-2">
+            <li><a href="https://psyverse.fun/pay?src=mirror-civilizations" target="_blank" rel="noopener noreferrer" className="hover:text-ink-950"><span className="lang-en">Reality Sovereignty ($29/$49)</span><span className="lang-zh">《现实主权》(¥99/¥199)</span></a></li>
+            <li><a href="https://sovereign-ai.psyverse.fun/?src=mirror-civilizations" target="_blank" rel="noopener noreferrer" className="hover:text-ink-950"><span className="lang-en">77 AI Kits ($59 Bundle)</span><span className="lang-zh">77 套 AI 源码 ($59)</span></a></li>
+            <li><a href="https://ai-for-money.psyverse.fun/?src=mirror-civilizations" target="_blank" rel="noopener noreferrer" className="hover:text-ink-950"><span className="lang-en">AI for Money</span><span className="lang-zh">AI 搞钱配方库</span></a></li>
+            <li><a href="https://psyverse.fun/payment?src=mirror-civilizations" target="_blank" rel="noopener noreferrer" className="hover:text-ink-950"><span className="lang-en">Direct Payment</span><span className="lang-zh">统一收款通道</span></a></li>
             <li><a href="https://psyverse.fun" className="hover:text-ink-950">psyverse.fun</a></li>
             <li><a href="https://psyverse.fun/atlas.html" className="hover:text-ink-950">Psyverse Atlas</a></li>
             <li><a href="https://16-frontiers.psyverse.fun" className="hover:text-ink-950">16 Frontiers</a></li>
