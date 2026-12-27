@@ -66,15 +66,15 @@ export default function HomePage() {
           </h2>
           <p className="mt-3 text-sm md:text-base text-ink-900/80 leading-relaxed max-w-3xl">
             <span className="lang-en">
-              Reading deep philosophy without owned execution systems still costs builders 20+ hours a week and $1,663 in fragmented SaaS subscriptions. After 29 days auditing 80 live MCP &amp; x402 tools, however, most builders still get stuck wiring tools, so we packaged two direct paths to sovereign assets.
+              Reading deep philosophy without owned execution systems still costs builders 20+ hours a week and $1,739 in fragmented SaaS subscriptions. After 29 days auditing 83 live MCP &amp; x402 tools, however, most builders still get stuck wiring tools, so we packaged two direct paths to sovereign assets.
             </span>
             <span className="lang-zh han-display">
-              只读思想却没有自有执行系统，每周仍会白白烧掉 20 小时与 $1,663 分散软件订阅成本。经过 29 天实测 80 套在线 MCP/x402 工具，但是大多数人仍卡在工具拼接，所以我们把理念压缩为两条可立即交付的主权路径。
+              只读思想却没有自有执行系统，每周仍会白白烧掉 20 小时与 $1,739 分散软件订阅成本。经过 29 天实测 83 套在线 MCP/x402 工具，但是大多数人仍卡在工具拼接，所以我们把理念压缩为两条可立即交付的主权路径。
             </span>
           </p>
           <div className="mt-6 grid gap-4 md:grid-cols-2">
             <a
-              href="https://psyverse.fun/pay?src=mirror-civilizations"
+              href="https://psyverse.fun/pay?src=mirror-civilizations&sku=master"
               target="_blank"
               rel="noopener noreferrer"
               className="group block rounded-2xl border border-ink-950/15 bg-white/70 p-6 hover:border-ink-950/40 transition-colors"
@@ -103,16 +103,16 @@ export default function HomePage() {
               className="group block rounded-2xl border border-ink-950/15 bg-white/70 p-6 hover:border-ink-950/40 transition-colors"
             >
               <div className="font-mono text-[10.5px] uppercase tracking-[0.2em] text-ink-900/70">
-                <span className="lang-en">Production Bundle · $59 vs $1,663</span>
-                <span className="lang-zh">生产级套件 · $59 打包（单买 $1,663）</span>
+                <span className="lang-en">Production Bundle · $59 vs $1,739 (Save $1,680)</span>
+                <span className="lang-zh">生产级套件 · $59 立省 $1,680（单买 $1,739）</span>
               </div>
               <div className="mt-2 font-display text-2xl text-ink-950">
-                <span className="lang-en">Sovereign AI Hub (79 Tools · 77 Kits)</span>
-                <span className="lang-zh han-display">Sovereign AI Hub（79 工具 · 77 源码包）</span>
+                <span className="lang-en">Sovereign AI Hub (83 Tools · 81 Kits)</span>
+                <span className="lang-zh han-display">Sovereign AI Hub（83 工具 · 81 源码包）</span>
               </div>
               <p className="mt-2 text-sm text-ink-900/75 leading-relaxed">
-                <span className="lang-en">79 live Base USDC x402 APIs &amp; MCP endpoints plus 77 self-hosted Node/CLI kits with 5-chain USDC/USDT verification and 0% platform cut.</span>
-                <span className="lang-zh han-display">79 款在线 Base USDC x402 API 与 MCP 端点 + 77 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签，零平台抽成。</span>
+                <span className="lang-en">83 live Base USDC x402 APIs &amp; MCP endpoints plus 81 self-hosted Node/CLI kits with 5-chain USDC/USDT verification and 0% platform cut.</span>
+                <span className="lang-zh han-display">83 款在线 Base USDC x402 API 与 MCP 端点 + 81 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签，零平台抽成。</span>
               </p>
               <div className="mt-4 font-mono text-[11px] uppercase tracking-[0.16em] text-ink-950">
                 <span className="lang-en">Open Sovereign AI Hub →</span>
@@ -121,6 +121,10 @@ export default function HomePage() {
             </a>
           </div>
           <div className="mt-5 flex flex-wrap gap-5 font-mono text-[11px] uppercase tracking-[0.16em] text-ink-900/70">
+            <a href="https://psyverse.fun/pay?src=mirror-civilizations&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="hover:text-ink-950">
+              <span className="lang-en">Unlock 81-Kit ($59) →</span>
+              <span className="lang-zh">自贩机 81 件套 ($59) →</span>
+            </a>
             <a href="https://ai-for-money.psyverse.fun/?src=mirror-civilizations" target="_blank" rel="noopener noreferrer" className="hover:text-ink-950">
               <span className="lang-en">AI for Money Playbooks ↗</span>
               <span className="lang-zh">AI 搞钱实战配方库 ↗</span>
