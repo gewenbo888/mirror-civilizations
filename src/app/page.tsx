@@ -103,16 +103,16 @@ export default function HomePage() {
               className="group block rounded-2xl border border-ink-950/15 bg-white/70 p-6 hover:border-ink-950/40 transition-colors"
             >
               <div className="font-mono text-[10.5px] uppercase tracking-[0.2em] text-ink-900/70">
-                <span className="lang-en">Production Bundle · $59 vs $1,815 (Save $1,756)</span>
-                <span className="lang-zh">生产级套件 · $59 立省 $1,756（单买 $1,815）</span>
+                <span className="lang-en">Production Bundle · $9 Starter or $59 vs $2,214 (Save $2,155)</span>
+                <span className="lang-zh">生产级套件 · $9 入门 / $59 全集（立省 $2,155）</span>
               </div>
               <div className="mt-2 font-display text-2xl text-ink-950">
-                <span className="lang-en">Sovereign AI Hub (87 Tools · 85 Kits)</span>
-                <span className="lang-zh han-display">Sovereign AI Hub（87 工具 · 85 源码包）</span>
+                <span className="lang-en">Sovereign AI Hub (108 Tools · 106 Kits)</span>
+                <span className="lang-zh han-display">Sovereign AI Hub（108 工具 · 106 源码包）</span>
               </div>
               <p className="mt-2 text-sm text-ink-900/75 leading-relaxed">
-                <span className="lang-en">87 live Base USDC x402 APIs &amp; MCP endpoints plus 85 self-hosted Node/CLI kits with 5-chain USDC/USDT verification and 0% platform cut.</span>
-                <span className="lang-zh han-display">87 款在线 Base USDC x402 API 与 MCP 端点 + 85 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签，零平台抽成。</span>
+                <span className="lang-en">108 live Base USDC x402 APIs &amp; MCP endpoints plus 106 self-hosted Node/CLI kits with 5-chain USDC/USDT verification and 0% platform cut.</span>
+                <span className="lang-zh han-display">108 款在线 Base USDC x402 API 与 MCP 端点 + 106 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签，零平台抽成。</span>
               </p>
               <div className="mt-4 font-mono text-[11px] uppercase tracking-[0.16em] text-ink-950">
                 <span className="lang-en">Open Sovereign AI Hub →</span>
@@ -121,9 +121,13 @@ export default function HomePage() {
             </a>
           </div>
           <div className="mt-5 flex flex-wrap gap-5 font-mono text-[11px] uppercase tracking-[0.16em] text-ink-900/70">
+            <a href="https://psyverse.fun/pay?src=mirror-civilizations&sku=sovereign-ai&tier=starter#arsenal" target="_blank" rel="noopener noreferrer" className="hover:text-ink-950">
+              <span className="lang-en">$9 Top-5 Starter Pack (Save $86) →</span>
+              <span className="lang-zh">$9 核心 5 件套体验版 →</span>
+            </a>
             <a href="https://psyverse.fun/pay?src=mirror-civilizations&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="hover:text-ink-950">
-              <span className="lang-en">Unlock 85-Kit ($59) →</span>
-              <span className="lang-zh">自贩机 85 件套 ($59) →</span>
+              <span className="lang-en">Unlock All-106-Kit ($59) →</span>
+              <span className="lang-zh">自贩机 106 件套 ($59) →</span>
             </a>
             <a href="https://ai-for-money.psyverse.fun/?src=mirror-civilizations" target="_blank" rel="noopener noreferrer" className="hover:text-ink-950">
               <span className="lang-en">AI for Money Playbooks ↗</span>
