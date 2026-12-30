@@ -66,10 +66,10 @@ export default function HomePage() {
           </h2>
           <p className="mt-3 text-sm md:text-base text-ink-900/80 leading-relaxed max-w-3xl">
             <span className="lang-en">
-              Reading deep philosophy without owned execution systems still costs builders 20+ hours a week and $1,815 in fragmented SaaS subscriptions. After 29 days auditing 87 live MCP &amp; x402 tools, however, most builders still get stuck wiring tools, so we packaged two direct paths to sovereign assets.
+              Reading deep philosophy without owned execution systems still costs builders 20+ hours a week and $2,214 in fragmented SaaS subscriptions. After 29 days auditing 108 live MCP &amp; x402 tools, however, most builders still get stuck wiring tools, so we packaged a $9 Top-5 Starter Pack plus the All-106-Kit Bundle ($59).
             </span>
             <span className="lang-zh han-display">
-              只读思想却没有自有执行系统，每周仍会白白烧掉 20 小时与 $1,815 分散软件订阅成本。经过 29 天实测 87 套在线 MCP/x402 工具，但是大多数人仍卡在工具拼接，所以我们把理念压缩为两条可立即交付的主权路径。
+              只读思想却没有自有执行系统，每周仍会白白烧掉 20 小时与 $2,214 分散软件订阅成本。经过 29 天实测 108 套在线 MCP/x402 工具，但是大多数人仍卡在工具拼接，所以我们直接封装了 $9 核心 5 件套 Starter 与 All-106-Kit 源码合辑（$59）。
             </span>
           </p>
           <div className="mt-6 grid gap-4 md:grid-cols-2">
